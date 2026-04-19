@@ -1,0 +1,50 @@
+﻿  main.cpp
+D:\Coding\OOP\lab5.1G\lab5.1G\Man.h(35,26): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Man.h(36,33): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Man.h(37,35): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Man.h(40,83): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Man.h(43,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Man.h(52,23): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Man.h(53,23): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Man.h(54,25): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Man.h(55,25): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Student.h(18,32): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Student.h(21,105): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Student.h(24,35): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Student.h(33,27): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Student.h(34,27): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Student.h(35,29): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+D:\Coding\OOP\lab5.1G\lab5.1G\Student.h(36,29): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'main.cpp')
+  
+  lab5.1G.vcxproj -> D:\Coding\OOP\lab5.1G\x64\Debug\lab5.1G.exe
